@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "parallax-depth-card",
+  "homepage": "https://spyui.online/components/parallax-depth-card",
+  "items": [
+    {
+      "name": "parallax-depth-card",
+      "type": "registry:ui",
+      "title": "Parallax Depth Card",
+      "description": "A pointer-responsive card with opposing background and foreground motion.",
+      "dependencies": [
+        "framer-motion@15.0.4"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/parallax-depth-card.tsx",
+          "type": "registry:ui",
+          "target": "@ui/parallax-depth-card.tsx"
+        }
+      ]
+    }
+  ]
+}
