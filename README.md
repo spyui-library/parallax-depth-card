@@ -4,7 +4,7 @@ A pointer-responsive card with opposing background and foreground motion.
 
 [Live Spy UI demo](https://spyui.online/components/parallax-depth-card)
 
-![Rendered neutral showcase](preview.png)
+![Rendered showcase with original media](preview-loaded.png)
 
 ## Install
 
@@ -33,10 +33,18 @@ npm install framer-motion@15.0.4
 ```tsx
 import ParallaxDepthCard from "@/components/ui/parallax-depth-card";
 
-export default function Example() { return <main className="grid min-h-screen place-items-center p-8"><ParallaxDepthCard bgUrl="/demo/poster.svg"><h2 className="text-3xl font-bold text-white">Depth in motion</h2><p className="text-white/80">Move your pointer to explore.</p></ParallaxDepthCard></main>; }
+export default function Example() {
+  return <main className="grid min-h-screen place-items-center bg-zinc-100 p-8">
+    <ParallaxDepthCard bgUrl="/demo/parallax-depth-card/depth.svg" className="max-w-lg">
+      <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-white/70">Explore the valley</p>
+      <h2 className="text-4xl font-bold text-white">Depth in motion</h2>
+      <p className="mt-2 text-white/80">Move your pointer to explore.</p>
+    </ParallaxDepthCard>
+  </main>;
+}
 ```
 
-For the media demo, copy the included neutral `public/demo/` assets into your project or substitute your own authorized image/video URLs.
+Copy the included original `public/demo/` artwork and silent demo clip into your project, or substitute your own authorized image/video URLs.
 
 ## Props and behavior
 
